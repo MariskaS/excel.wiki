@@ -1,13 +1,13 @@
 [Demo project - Basic Webpack setup](https://github.com/MariskaS/pureJsTemplate/tree/main)
 
 # Content:
-1. [Basic Webpack setup](user-content-basic-webpack-setup)
-1. [Add hash](user-content-add-hash)
-1. [Clear dist folder after each build](user-content-clear-dist-folder-after-each-build)
-1. [Add an HTML to the build](user-content-add-an-html-to-the-build)
-1. [Add favicon to the build](user-content-add-favicon-to-the-build)
-1. [Add Sass and minify CSS](user-content-add-sass-and-minify-css)
-1. [Add Babel](user-content-add-babel)
+1. [Basic Webpack setup](#user-content-basic-webpack-setup)
+1. [Add hash](#user-content-add-hash)
+1. [Clear dist folder after each build](#user-content-clear-dist-folder-after-each-build)
+1. [Add an HTML to the build](#user-content-add-an-html-to-the-build)
+1. [Add favicon to the build](#user-content-add-favicon-to-the-build)
+1. [Add Sass and minify CSS](#user-content-add-sass-and-minify-css)
+1. [Add Babel](#user-content-add-babel)
 
 # Basic Webpack setup
 1. Create a repository on GitHub;
